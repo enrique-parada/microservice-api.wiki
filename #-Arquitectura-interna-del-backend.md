@@ -1,4 +1,4 @@
-# Arquitectura interna del backend
+
 
 Esta página describe en detalle cómo está organizado el código del backend `microservice-api`, cómo se estructura la aplicación FastAPI, cómo se integra con Mangum para AWS Lambda y cómo se gestionan la configuración y los modelos de datos.
 
