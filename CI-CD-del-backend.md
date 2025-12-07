@@ -1,4 +1,3 @@
-# CI/CD del backend
 
 Esta página describe el pipeline de **CI/CD** del backend `microservice-api`, la estrategia de ramas aplicada en este repositorio y cómo se usan los checks de GitHub Actions para proteger las ramas principales.
 
