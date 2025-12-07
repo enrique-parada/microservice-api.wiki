@@ -176,14 +176,14 @@ Esta wiki se organiza en las siguientes páginas:
    - Tests, linting, bandit.
    - Reglas de protección de ramas específicas de este repo.
 
-4. **Empaquetado y despliegue en Lambda**  
+4. **Contratos de la API (endpoints y modelos)**  
+   - Descripción detallada de cada endpoint.
+   - Esquemas de entrada/salida (Pydantic models).
+
+5. **Empaquetado y despliegue en Lambda**  
    - Explicación del script `build_lambda_zip.sh`.
    - Rol de `main.py` como bridge para el handler de Lambda.
    - Relación con el repo `infra-terraform`.
-
-5. **Contratos de la API (endpoints y modelos)**  
-   - Descripción detallada de cada endpoint.
-   - Esquemas de entrada/salida (Pydantic models).
 
 6. **Operación y troubleshooting**  
    - Cómo depurar errores desde CloudWatch Logs.
